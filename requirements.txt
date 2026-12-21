@@ -1,0 +1,26 @@
+# BioGAT-Rehab pinned environment (P0)
+#
+# torch / torch-geometric are intentionally pinned as a matched, officially
+# supported pair rather than "latest of each" -- see docs/ENVIRONMENT_NOTES.md
+# for why, and for the CUDA-specific install commands for torch-geometric's
+# compiled extras (torch-scatter, torch-sparse), which are NOT plain pip
+# installs and must not be added to this file.
+#
+# Exact-pinned below: verified current as of Sept 2026 (PyG release notes /
+# this sandbox's installed versions). Everything else is a floor version,
+# not a fabricated exact pin -- run `pip freeze > requirements-lock.txt`
+# after your first successful install (Step 3 of ENVIRONMENT_NOTES.md) and
+# commit that lockfile; THAT is the pin of record for reported-number runs.
+
+torch==2.12.0
+torch-geometric==2.8.0
+torch-geometric-temporal==0.56.2
+
+scikit-learn==1.8.0
+matplotlib==3.10.8
+tensorboard>=2.15
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+pyyaml>=6.0
+pytest>=8.0

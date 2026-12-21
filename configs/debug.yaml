@@ -1,0 +1,17 @@
+# Minimal debug config used by tests/test_utils.py to verify load_config
+# round-trips values correctly. Not a real training config.
+dataset:
+  name: kimore
+  root: data/raw/kimore
+  batch_size: 4
+
+seed: 42
+
+model:
+  name: stgcn_debug
+  hidden_channels: 16
+
+training:
+  epochs: 1
+  lr: 0.001
+  optimizer: adam
